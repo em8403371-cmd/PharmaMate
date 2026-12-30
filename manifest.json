@@ -1,0 +1,19 @@
+
+{
+  "name": "PharmaMate",
+  "short_name": "PharmaMate",
+  "description": "Your Pharmacy Learning Companion",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080817",
+  "theme_color": "#080817",
+  "icons": [
+    {
+      "src": "./PharmaMate-icon.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
